@@ -26,6 +26,6 @@
 ####-오류 수정 (ex) explorer로 열었을 때 한글 깨짐 현상 수정
 ####-영어 단어만 빼고 한글만 출력되도록 함수 추가  
 
-####+github page: 
+####+github page: https://19-2-skku-oss.github.io/2019-2-OSS-L8/
 
 
