@@ -22,4 +22,4 @@
 #### -새로운 기능 및 함수 추가: 홍민기
 
 ## 5. 정적페이지 링크
-#### [정적페이지] (https://19-2-skku-oss.github.io/2019-2-OSS-L8-page/)
+#### [정적페이지](https://19-2-skku-oss.github.io/2019-2-OSS-L8-page/)
