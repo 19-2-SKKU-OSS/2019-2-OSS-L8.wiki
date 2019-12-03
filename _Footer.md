@@ -1,1 +1,0 @@
-First activity hangul.js
