@@ -27,7 +27,3 @@
 #### -영어 단어만 빼고 한글만 출력되도록 함수 추가  
 
 
-
-## +github page: https://19-2-SKKU-OSS.github.io/2019-2-OSS-L8/
-
-
